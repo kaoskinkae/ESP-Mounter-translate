@@ -4,6 +4,8 @@
 >
 > **Micky1979** created [ESP Mounter Pro](https://www.insanelymac.com/forum/files/file/566-esp-mounter-pro/). The original page credits **Micky1979 and InsanelyMac**. This guide contributes a Spanish localization example for the existing application.
 
+[![focus · Spanish](https://img.shields.io/badge/focus-Spanish-166b72?style=flat)](https://github.com/kaoskinkae/ESP-Mounter-translate#readme)
+
 This example translates the **Run at login** control into Spanish. The interface text changes while the control's object ID stays the same.
 
 ## Find the object ID
