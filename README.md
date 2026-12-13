@@ -36,3 +36,5 @@ Repeat for each label using its own ID. Relaunch the copy with Spanish selected 
 ![Screenshot](https://github.com/user-attachments/assets/6bd0df7d-e3f6-46aa-aa80-01fbeca401c1)
 
 The Hackintosh Spain YouTube channel also covers this process in Spanish.
+
+[![GitHub · kaoskinkae | YouTube · Hackintosh España — More than a club...](https://raw.githubusercontent.com/kaoskinkae/kaoskinkae/main/assets/signature.svg)](https://www.youtube.com/channel/UC9ZWGmlQehkUruNIhNRYwBw)
