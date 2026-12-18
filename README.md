@@ -8,6 +8,12 @@
 
 This example translates the **Run at login** control into Spanish. The interface text changes while the control's object ID stays the same.
 
+## macOS Tahoe
+
+The original ESP Mounter Pro failed to mount an EFI on the guide maintainer’s Tahoe setup. [StefanAlMare](https://github.com/StefanAlMare/ESP-Mounter-Pro-Tahoe-Patch) published a compatibility patch for Micky1979’s 1.9.1 and later developed the separate ESP Mounter Pro Tahoe app. This localization guide covers the original interface.
+
+[Compare EFI mounting tools and Tahoe support](https://github.com/kaoskinkae/MagicEFIPlus/blob/main/COMPARISON.md)
+
 ## Find the object ID
 
 1. Work on a copy of ESP Mounter Pro. Editing resources can invalidate the app signature, and updates may overwrite local changes.
